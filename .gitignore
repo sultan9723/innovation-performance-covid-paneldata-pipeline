@@ -1,0 +1,11 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Raw and generated data
+data/raw/*
+data/processed/*
+output/*
+logs/*
